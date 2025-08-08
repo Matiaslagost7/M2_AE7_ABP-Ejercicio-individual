@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Perfil</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <span class="logo">Perfil</span>
+            <ul>
+                <li>Inicio</li>
+                <li>Mi Perfil</li>
+                <li>Encontrar Conexiones</li>
+                <li class="logout">Cerrar Sesión</li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="perfil">
+            <div class="perfil-info">
+                <img src="perfil.jpg" alt="Perfil" class="perfil-img">
+                <section class="datos-perfil">
+                    <h1 id="nombre-perfil">Matias Lagos T</h1>
+                    <p class="ubicacion" id="ubicacion-perfil">Santiago, Chile</p>
+                    <p id="titulo-perfil" >Ingeniero Comercial | Desarrollador Full Stack</p>
+                </section>    
+                <p class="descripcion " id="descripcion-perfil">
+                    Soy Matías Lagos Toledo, Ingeniero Comercial con una sólida base en gestión y análisis de datos. 
+                    Mi experiencia incluye el diseño e implementación de estrategias de marketing digital, 
+                    optimización de procesos operativos e inventario con resultados cuantificables, 
+                    y una probada capacidad en la atención directa al cliente y manejo de transacciones de caja.
+                </p>
+                <button class="edit-profile" id="editar-perfil">Editar perfil</button>
+                <h2>Educación</h2>
+                <p>Ingeniería Comercial
+                    <br>
+                    Universidad de La Frontera
+                    <br>
+                    Temuco, Chile
+                </p>
+                <p>Bootcamp de Desarrollo Web Full Stack
+                    <br>
+                    Skillnest
+                    <br>
+                    Temuco, Chile
+                </p>
+            </div>
+        </section>
+        <section class="contactos">
+            <div class="solicitudes">
+                <h3>Solicitudes de Conexión (<span id="solicitudes-contador">2</span>)</h3>
+                <section class="cuadradosolicitud">
+                    <div class="solicitud_1">
+                        <img src="persona1.jpg" alt="Imagen de una persona" class="img_solicitud_1">
+                        <span>Kai Schröder</span>
+                        <button class="accept">✔</button>
+                        <button class="deny">✖</button>
+                    </div>
+                    <div class="solicitud_2">
+                        <img src="persona2.jpg" alt="Imagen de una persona" class="img_solicitud_2">
+                        <span>Amira El-Masry</span>
+                        <button class="accept">✔</button>
+                        <button class="deny">✖</button>
+                    </div>
+                </section>
+            </div>    
+            <div class="conexiones">
+                <h4>Tus Conexiones (<span id="conexiones-contador">500</span>)</h4>
+                <ul>
+                    <li>Adrien Desplat</li>
+                    <li>Aarav Patel</li>
+                    <li>Lina Kovačević</li>
+                    <li>Mateo Hernández</li>
+                    <li>Yuna Kim</li>
+                    <li>Liam O'Brien</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

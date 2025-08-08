@@ -1,0 +1,127 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+header {
+    background: #333;
+    color: white;
+}
+
+.logo {
+    font-size: 24px;
+    margin-left: 20px;
+    font-weight: bold;
+    align-content: center;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    margin: 20px;
+    cursor: pointer;
+}
+
+nav .logout {
+    margin-left: auto;
+    padding: 5px 15px;
+    background: #39c3e6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.perfil {
+    display:flex;
+    align-items: flex-start;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 20px;
+    margin-left: 30px;
+    width: 500px;
+}
+
+.perfil-img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+}
+
+.descripcion {
+    text-align: justify;
+}
+
+.datos-perfil h1,
+.datos-perfil p {
+    margin: 2px 0;
+    padding: 0;
+    line-height: 1.1;
+}
+
+.perfil-info, .solicitudes, .conexiones {
+    background: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    width: 350px;
+    margin-left: 30px;
+}
+
+.contactos h3, h4{  
+    margin: 10px;
+}
+
+.conexiones {
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+}
+
+.solicitud_1, .solicitud_2 {
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+    margin: 10px 0;
+}
+
+.img_solicitud_1, .img_solicitud_2 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+
+button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.edit-profile {
+    margin-top: 10px;
+    background: #0095f6;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
